@@ -1,0 +1,19 @@
+{
+  "info": {
+    "name": "Quotes Database",
+    "version": "1.0.0",
+    "total": 2
+  },
+  "quotes": [
+    {
+      "id": "1",
+      "text": "El exito es mio",
+      "author": "Anonimo"
+    },
+    {
+      "id": "2",
+      "text": "La Motivacion nos impulsa a empezar y el habito nos  permite continuar",
+      "author": "Jim Rum"
+    }
+  ]
+}
